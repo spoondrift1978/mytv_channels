@@ -9,8 +9,8 @@
       "url": "http://肥猫.net/"
     },
     {
-      "name": "iptv365",
-      "url": "https://play.iptv365.org/饭太硬/api.json"
+      "name": "阿在配置地址",
+      "url": "http://azai1314.top/tv"
     },
     {
       "name": "南风",
